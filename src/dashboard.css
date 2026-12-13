@@ -1,0 +1,18 @@
+.dash { margin-bottom: 1.25rem; }
+.dash-photos { position: relative; height: 17rem; border-radius: 18px; overflow: hidden; background: var(--ink); }
+.dash-photos div { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; animation: fade 18s infinite; }
+.dash-photos::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 30%, rgba(10, 12, 16, .85)); }
+.dash-photos p { position: absolute; z-index: 1; left: 1.25rem; right: 1.25rem; bottom: 3rem; margin: 0; color: #fff; font: 700 2.2rem/1.1 'Barlow Condensed', system-ui, sans-serif; }
+@keyframes fade { 0% { opacity: 0; } 8%, 33% { opacity: 1; } 41%, 100% { opacity: 0; } }
+
+/* The floating tiles overlap the bottom of the photo */
+.dash-stats { position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: .6rem; margin: -2.25rem .75rem 0; }
+.dash-stats div { background: rgba(255, 255, 255, .88); backdrop-filter: blur(10px); border-radius: 12px; padding: .7rem .9rem; box-shadow: 0 10px 25px rgba(23, 27, 34, .18); }
+.dash-stats dt { font-size: .85rem; }
+.dash-stats dd { margin: 0; font: 700 1.8rem 'Barlow Condensed', system-ui, sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+  .dash-photos div { animation: none; }
+  .dash-photos div:first-child { opacity: 1; }
+}
+@media print { .dash { display: none; } }
