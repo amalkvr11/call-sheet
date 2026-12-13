@@ -1,3 +1,4 @@
+import CallSheet from './CallSheet'
 import { useState } from 'react'
 import { ShootDayForm, CastSection, SceneSection } from './Forms'
 
@@ -47,6 +48,7 @@ export default function App() {
         onAdd={addScene}
         onDelete={deleteScene}
       />
+<CallSheet sheet={sheet} />
     </main>
   )
 }

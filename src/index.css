@@ -9,3 +9,6 @@ input:not([type="checkbox"]) { display: block; width: 100%; margin-top: .25rem; 
 button { cursor: pointer; }
 ul { list-style: none; padding: 0; }
 li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid #ccd; }
+.sheet { margin-top: 3rem; }
+.sheet li { justify-content: flex-start; }
+.call { font-size: 1.25rem; font-weight: 700; }
