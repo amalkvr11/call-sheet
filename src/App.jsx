@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { ShootDayForm, CastSection, SceneSection } from './Forms'
 import CallSheet from './CallSheet'
 import { save, load, encodeSheet, decodeSheet } from './share'
+import { findWarnings } from './warnings'
 
 const emptySheet = { date: '', location: '', callTime: '', scenes: [], cast: [] }
 
@@ -72,6 +73,8 @@ function Editor() {
     }
   }
 
+  const warnings = findWarnings(sheet)
+
   return (
     <main>
       <h1>Call sheet</h1>
@@ -83,6 +86,12 @@ function Editor() {
         onAdd={addScene}
         onDelete={deleteScene}
       />
+      {warnings.length > 0 && (
+        <div className="warnings" role="alert">
+          <h2>Check before sending</h2>
+          {warnings.map((w, i) => <p key={i}>{w}</p>)}
+        </div>
+      )}
       <CallSheet sheet={sheet} />
       <button type="button" onClick={share}>Copy share link</button>
       {link && (

@@ -14,3 +14,4 @@ li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0;
 .call { font-size: 1.25rem; font-weight: 700; }
 .people { display: flex; flex-wrap: wrap; gap: .5rem; }
 .people [aria-pressed="true"] { background: #16202a; color: #fff; }
+.warnings { background: #fff3cd; padding: 0 1rem; margin-top: 2rem; }
