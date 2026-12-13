@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #fff; color: #16202a; }
+main { max-width: 32rem; margin: 0 auto; padding: 1rem; }
+h2 { border-bottom: 3px solid #16202a; padding-bottom: .25rem; margin-top: 2rem; }
+label { display: block; margin-bottom: .75rem; }
+input, button { font: inherit; padding: .5rem; }
+input:not([type="checkbox"]) { display: block; width: 100%; margin-top: .25rem; }
+.tick input { margin-right: .5rem; }
+button { cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid #ccd; }
