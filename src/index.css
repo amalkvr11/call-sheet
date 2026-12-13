@@ -12,3 +12,5 @@ li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0;
 .sheet { margin-top: 3rem; }
 .sheet li { justify-content: flex-start; }
 .call { font-size: 1.25rem; font-weight: 700; }
+.people { display: flex; flex-wrap: wrap; gap: .5rem; }
+.people [aria-pressed="true"] { background: #16202a; color: #fff; }
