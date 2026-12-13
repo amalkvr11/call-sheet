@@ -74,6 +74,9 @@ export default function CallSheet({ sheet }) {
           </li>
         ))}
       </ul>
+      <button type="button" onClick={() => window.print()}>
+        Print or save as PDF
+      </button>
     </section>
   )
 }

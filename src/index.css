@@ -15,3 +15,9 @@ li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0;
 .people { display: flex; flex-wrap: wrap; gap: .5rem; }
 .people [aria-pressed="true"] { background: #16202a; color: #fff; }
 .warnings { background: #fff3cd; padding: 0 1rem; margin-top: 2rem; }
+
+/* When printing, show only the call sheet */
+@media print {
+  main > :not(.sheet), .people, .sheet button { display: none; }
+  .sheet { margin-top: 0; }
+}
